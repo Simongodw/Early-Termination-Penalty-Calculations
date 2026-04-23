@@ -1,0 +1,22 @@
+{
+  "name": "leaseflow-protocol",
+  "version": "1.0.0",
+  "description": "LeaseFlow Protocol with Early Termination Penalty Calculations",
+  "main": "index.js",
+  "scripts": {
+    "build": "forge build",
+    "test": "forge test",
+    "test-verbose": "forge test -vvv",
+    "deploy-local": "forge script script/Deploy.s.sol --rpc-url http://localhost:8545 --broadcast",
+    "deploy-goerli": "forge script script/Deploy.s.sol --rpc-url goerli --broadcast --verify",
+    "lint": "forge fmt --check",
+    "format": "forge fmt"
+  },
+  "devDependencies": {
+    "@foundry-rs/hardhat-foundry": "^0.2.0",
+    "hardhat": "^2.17.0"
+  },
+  "keywords": ["solidity", "foundry", "lease", "defi"],
+  "author": "LeaseFlow Team",
+  "license": "MIT"
+}
